@@ -1,0 +1,29 @@
+.header-container {
+  padding: 1rem;
+  background-color: #0b0f1f;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-container a {
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 1.5rem;
+    color: white;
+}
+
+.main-text{
+    text-align: center;
+    color: white;
+    background-color: #070e29;
+    margin: 0;
+}
+
+.header-container a:hover {
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 1.5rem;
+    color: rgb(189, 181, 181);
+}
